@@ -1,0 +1,87 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Noto+Serif:ital,wght@0,400;0,700;1,400&display=swap');
+
+@theme {
+  --color-surface-container: #201f1f;
+  --color-background: #131313;
+  --color-tertiary-container: #afb1cd;
+  --color-primary-container: #d4af37;
+  --color-secondary-fixed-dim: #d6baff;
+  --color-inverse-on-surface: #313030;
+  --color-on-background: #e5e2e1;
+  --color-on-tertiary-fixed: #171a2f;
+  --color-surface-variant: #353534;
+  --color-secondary-fixed: #ecdcff;
+  --color-tertiary-fixed-dim: #c3c4e1;
+  --color-error-container: #93000a;
+  --color-surface-container-highest: #353534;
+  --color-on-secondary-fixed-variant: #543782;
+  --color-primary-fixed: #ffe088;
+  --color-error: #ffb4ab;
+  --color-inverse-primary: #735c00;
+  --color-outline: #99907c;
+  --color-on-primary-container: #554300;
+  --color-on-surface: #e5e2e1;
+  --color-on-primary: #3c2f00;
+  --color-on-secondary-fixed: #270254;
+  --color-on-primary-fixed: #241a00;
+  --color-inverse-surface: #e5e2e1;
+  --color-on-secondary-container: #cdadff;
+  --color-surface-container-high: #2a2a2a;
+  --color-surface: #131313;
+  --color-surface-bright: #3a3939;
+  --color-secondary: #d6baff;
+  --color-tertiary: #cbccea;
+  --color-on-tertiary-container: #41435b;
+  --color-on-primary-fixed-variant: #574500;
+  --color-secondary-container: #593c87;
+  --color-on-surface-variant: #d0c5af;
+  --color-primary: #f2ca50;
+  --color-outline-variant: #4d4635;
+  --color-surface-dim: #131313;
+  --color-on-tertiary: #2c2f45;
+  --color-on-error-container: #ffdad6;
+  --color-surface-container-low: #1c1b1b;
+  --color-on-secondary: #3d1f6a;
+  --color-surface-container-lowest: #0e0e0e;
+  --color-on-error: #690005;
+  --color-on-tertiary-fixed-variant: #42455d;
+  --color-primary-fixed-dim: #e9c349;
+  --color-surface-tint: #e9c349;
+  --color-tertiary-fixed: #dfe0fe;
+
+  --font-sans: "Manrope", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Noto Serif", ui-serif, Georgia, serif;
+
+  --spacing-gutter: 24px;
+  --spacing-container-max: 1280px;
+  --spacing-section-gap: 120px;
+  --spacing-margin-edge: 40px;
+  --spacing-unit: 8px;
+}
+
+@layer base {
+  body {
+    @apply bg-background text-on-background font-sans;
+    min-height: 100vh;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif;
+  }
+}
+
+@layer components {
+  .glass-pane {
+    @apply bg-[rgba(45,11,90,0.15)] backdrop-blur-[20px] border border-yellow-500/10;
+  }
+  
+  .sun-button {
+    @apply shadow-[0_0_15px_rgba(212,175,55,0.3)] transition-all duration-300 hover:shadow-[0_0_30px_rgba(212,175,55,0.5)] hover:scale-102;
+  }
+}
+
+.star-field {
+  background-image: radial-gradient(circle at 50% 50%, rgba(45, 11, 90, 0.2) 0%, transparent 70%),
+    url("data:image/svg+xml,%3Csvg width='400' height='400' viewBox='0 0 400 400' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='%23ffffff' fill-opacity='0.05' fill-rule='evenodd'%3E%3Ccircle cx='2' cy='2' r='1'/%3E%3Ccircle cx='50' cy='80' r='1'/%3E%3Ccircle cx='120' cy='20' r='1'/%3E%3Ccircle cx='200' cy='150' r='1'/%3E%3Ccircle cx='300' cy='50' r='1'/%3E%3Ccircle cx='380' cy='120' r='1'/%3E%3Ccircle cx='20' cy='200' r='1'/%3E%3Ccircle cx='80' cy='300' r='1'/%3E%3Ccircle cx='150' cy='250' r='1'/%3E%3Ccircle cx='250' cy='380' r='1'/%3E%3Ccircle cx='350' cy='320' r='1'/%3E%3C/g%3E%3C/svg%3E");
+}
